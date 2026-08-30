@@ -1,0 +1,29 @@
+{
+  "name": "test-suite-health",
+  "version": "0.1.0",
+  "description": "Finds test cases that are protecting nothing - assertions that cannot fail, suppressed coverage nobody is counting, and duplicates - without ever recommending a deletion.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test \"src/*.test.ts\"",
+    "demo": "tsx examples/demo.ts"
+  },
+  "keywords": [
+    "playwright", "typescript", "test-automation", "qa", "sdet",
+    "test-suite-health", "flaky-tests", "test-coverage", "static-analysis", "ts-morph"
+  ],
+  "dependencies": {
+    "ts-morph": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": { "node": ">=20" }
+}
